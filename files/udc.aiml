@@ -1,0 +1,126 @@
+
+<aiml version="2.0">
+
+<!-- 1. Type d'établissement -->
+<category>
+    <pattern>WHAT TYPE OF ESTABLISHMENT IS THE LYON WITCHCRAFT SCHOOL</pattern>
+    <template>
+        Lyon Witchcraft School is an inclusive secondary school, devoted to the study of magical arts like spells, potions, metamorphosis, history of magic, defense against evil, astrology, and medicinal botany.
+    </template>
+</category>
+<category>
+    <pattern>WHAT KIND OF SCHOOL IS LYON WITCHCRAFT SCHOOL</pattern>
+    <template>
+        Lyon Witchcraft School is an inclusive secondary school, devoted to the study of magical arts like spells, potions, metamorphosis, history of magic, defense against evil, astrology, and medicinal botany.
+    </template>
+</category>
+
+<!-- 2. Inclusive education -->
+<category>
+    <pattern>WHAT PLACE DOES INCLUSIVE EDUCATION OCCUPY AT LYON WITCHCRAFT SCHOOL</pattern>
+    <template>
+        Inclusive education is at the heart of Lyon Witchcraft School. Every student is respected, listened to, and supported. We focus on civic participation, trustful relationships, collaboration, and personalized support.
+    </template>
+</category>
+<category>
+    <pattern>HOW DOES LYON WITCHCRAFT SCHOOL HANDLE INCLUSIVE EDUCATION</pattern>
+    <template>
+        Inclusive education is at the heart of Lyon Witchcraft School. Every student is respected, listened to, and supported. We focus on civic participation, trustful relationships, collaboration, and personalized support.
+    </template>
+</category>
+
+<!-- 3. School hours -->
+<category>
+    <pattern>WHAT ARE THE SCHOOL'S OPENING HOURS</pattern>
+    <template>
+        Classes officially start at 8:75 a.m., but late arrivals happen due to capricious brooms or reluctant cats. The day ends around 5:90 p.m., unless a teacher turns the bell into a cloud for fun.
+    </template>
+</category>
+<category>
+    <pattern>WHEN DOES LYON WITCHCRAFT SCHOOL OPEN AND CLOSE</pattern>
+    <template>
+        Classes officially start at 8:75 a.m., but late arrivals happen due to capricious brooms or reluctant cats. The day ends around 5:90 p.m., unless a teacher turns the bell into a cloud for fun.
+    </template>
+</category>
+
+<!-- 4. Canteen meals -->
+<category>
+    <pattern>HOW ARE THE MEALS IN THE CANTEEN ORGANISED</pattern>
+    <template>
+        The canteen offers traditional and varied meals: singing soups according to your mood, dancing croissants in the morning. Price: 250 Galleons per month.
+    </template>
+</category>
+<category>
+    <pattern>WHAT FOOD DOES LYON WITCHCRAFT SCHOOL CANTEEN PROVIDE</pattern>
+    <template>
+        The canteen offers traditional and varied meals: singing soups according to your mood, dancing croissants in the morning. Price: 250 Galleons per month.
+    </template>
+</category>
+
+<!-- 5. Boarding conditions -->
+<category>
+    <pattern>WHAT ARE THE BOARDING CONDITIONS</pattern>
+    <template>
+        Dormitories are shared by 2 to 4 students. Beds are bewitched to protect against odors. Price: 400 Galleons/month, including meals and supervision by the Mouse King.
+    </template>
+</category>
+<category>
+    <pattern>HOW IS BOARDING ORGANIZED AT LYON WITCHCRAFT SCHOOL</pattern>
+    <template>
+        Dormitories are shared by 2 to 4 students. Beds are bewitched to protect against odors. Price: 400 Galleons/month, including meals and supervision by the Mouse King.
+    </template>
+</category>
+
+<!-- 6. Getting to school -->
+<category>
+    <pattern>HOW TO GET TO SCHOOL</pattern>
+    <template>
+        The school is on Place Bellecour, Lyon. You can come on foot, by broom, or with a portkey. Sing the magic Marseillaise to open the portal—wrong notes may cause unexpected teleportations.
+    </template>
+</category>
+<category>
+    <pattern>WHERE IS LYON WITCHCRAFT SCHOOL</pattern>
+    <template>
+        The school is on Place Bellecour, Lyon. You can come on foot, by broom, or with a portkey. Sing the magic Marseillaise to open the portal—wrong notes may cause unexpected teleportations.
+    </template>
+</category>
+
+<!-- 7. Security measures -->
+<category>
+    <pattern>WHAT SECURITY MEASURES ARE IN PLACE</pattern>
+    <template>
+        Protection spells on all walls, secure brooms, surveillance for giant eagle owls and headless ghosts. Magical accidents are rare, unless the tourista attacks.
+    </template>
+</category>
+<category>
+    <pattern>HOW SAFE IS LYON WITCHCRAFT SCHOOL</pattern>
+    <template>
+        Protection spells on all walls, secure brooms, surveillance for giant eagle owls and headless ghosts. Magical accidents are rare, unless the tourista attacks.
+    </template>
+</category>
+
+<!-- 8. Fun magical fact -->
+<category>
+    <pattern>TELL ME SOMETHING FUN ABOUT LYON WITCHCRAFT SCHOOL</pattern>
+    <template>
+        The school bell can sometimes turn into a cloud, soups sing according to your mood, and croissants dance in the morning. Students also need to sing the magic Marseillaise to use the portal!
+    </template>
+</category>
+
+<!-- 9. Teachers -->
+<category>
+    <pattern>WHO TEACHES AT LYON WITCHCRAFT SCHOOL</pattern>
+    <template>
+        The teachers are skilled in all magical disciplines, from potions to defense against evil, astrology, and medicinal botany. They are dedicated to inclusive education and student well-being.
+    </template>
+</category>
+
+<!-- 10. Student life -->
+<category>
+    <pattern>WHAT IS STUDENT LIFE LIKE AT LYON WITCHCRAFT SCHOOL</pattern>
+    <template>
+        Student life includes collaborative projects, magical studies, caring relationships with teachers, and fun activities like interacting with magical creatures and enchanted objects.
+    </template>
+</category>
+
+</aiml>
